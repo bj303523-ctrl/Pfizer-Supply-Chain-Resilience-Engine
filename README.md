@@ -1,6 +1,18 @@
 # Pfizer Strategic Resilience Decision Engine
 
-## Overview
+**Python | Supply Chain Analytics | Risk Modeling | Decision Support**
+
+A public-data digital twin prototype evaluating supply
+continuity risk, external cost pressures, and operational
+resilience across a simulated pharmaceutical supply network.
+
+## Interactive Executive Dashboard
+
+[**Launch Live Interactive Dashboard →**](YOUR_GITHUB_PAGES_URL)
+
+![Executive Dashboard](dashboard-preview.png)
+
+## Project Overview
 
 This project is a Python-based supply chain resilience analytics prototype for Pfizer's sterile injectable network. It integrates live public volatility signals, official public regulatory data, public financial filings, and Pfizer-relevant public/proxy operating assumptions to evaluate the trade-off between operational cost pressure and supply continuity risk.
 
