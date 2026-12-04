@@ -1,0 +1,6 @@
+Site,Product Family,Priority,Site Product Risk Score,Allocated Revenue Proxy,Current Margin Proxy,Margin At Risk Short Term,Margin At Risk Long Term Target,Financial Basis
+"Rocky Mount, NC",Sterile Oncology,High,71.62,13842136931.35199,9402206217.522106,1212094816.73808,666652149.2059441,SEC company-level revenue/gross margin allocated by site-product risk share
+"Kalamazoo, MI",Sterile Anti-infectives,High,68.28,13196608624.304857,8963734159.905186,1101678783.1889868,605923330.7539427,SEC company-level revenue/gross margin allocated by site-product risk share
+"Puurs, Belgium",Sterile Vaccines and Biologics,Medium,64.06,12381001002.826145,8409736530.221532,969709899.8267844,533340444.90473145,SEC company-level revenue/gross margin allocated by site-product risk share
+"McPherson, KS",Sterile Analgesics,Medium,63.77,12324952137.843012,8371665603.063177,960950007.9132098,528522504.3522654,SEC company-level revenue/gross margin allocated by site-product risk share
+Singapore,Sterile Regional Supply,Medium,61.34,11855301303.67399,8052657489.2879925,889110018.707266,489010510.28899634,SEC company-level revenue/gross margin allocated by site-product risk share
