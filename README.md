@@ -14,7 +14,6 @@ resilience across a simulated pharmaceutical supply network.
 
 
 ## Project Overview
-...
 
 This project is a Python-based supply chain resilience analytics prototype for Pfizer's sterile injectable network. It integrates live public volatility signals, official public regulatory data, public financial filings, and Pfizer-relevant public/proxy operating assumptions to evaluate the trade-off between operational cost pressure and supply continuity risk.
 
