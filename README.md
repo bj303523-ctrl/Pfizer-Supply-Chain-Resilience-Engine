@@ -8,7 +8,7 @@ resilience across a simulated pharmaceutical supply network.
 
 ## Interactive Executive Dashboard
 
-[**Launch Live Interactive Dashboard →**](YOUR_GITHUB_PAGES_URL)
+[**Launch Live Interactive Dashboard →**](https://bj303523-ctrl.github.io/Pfizer-Supply-Chain-Resilience-Engine/dashboard/)
 
 ![Executive Dashboard](dashboard-preview.png)
 
