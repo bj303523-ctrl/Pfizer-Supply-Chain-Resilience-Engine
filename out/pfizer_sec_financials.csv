@@ -1,5 +1,0 @@
-date,fiscal_year,fiscal_period,form,metric,value,source,entity
-2026-07-08,2025,FY,10-K,revenue,63600000000,SEC_COMPANYFACTS_MOCK,Pfizer Inc.
-2026-07-08,2025,FY,10-K,cost_of_revenue,20400000000,SEC_COMPANYFACTS_MOCK,Pfizer Inc.
-2026-07-08,2025,FY,10-K,gross_profit,43200000000,SEC_COMPANYFACTS_MOCK,Pfizer Inc.
-2026-07-08,2025,FY,10-K,inventory,9800000000,SEC_COMPANYFACTS_MOCK,Pfizer Inc.

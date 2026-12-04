@@ -1,6 +1,0 @@
-date,drug_name,therapeutic_area,dosage_form,shortage_status,shortage_reason,medical_necessity_score,source_note,source
-2026-06-30,sterile water injection,other,injectable,watchlist,cGMP/manufacturing constraints proxy,0.90,FDA Drug Shortages public watchlist proxy; replace with downloaded FDA shortage dataset when available,FDA_DRUG_SHORTAGES_WATCHLIST
-2026-06-30,epinephrine injection,emergency medicine,injectable,watchlist,demand and supply vulnerability proxy,0.96,FDA Drug Shortages public watchlist proxy; replace with downloaded FDA shortage dataset when available,FDA_DRUG_SHORTAGES_WATCHLIST
-2026-06-30,norepinephrine injection,emergency medicine,injectable,watchlist,demand and supply vulnerability proxy,0.96,FDA Drug Shortages public watchlist proxy; replace with downloaded FDA shortage dataset when available,FDA_DRUG_SHORTAGES_WATCHLIST
-2026-06-30,oncology injectable proxy,oncology,injectable,watchlist,sterile injectable shortage sensitivity proxy,0.94,FDA Drug Shortages public watchlist proxy; replace with downloaded FDA shortage dataset when available,FDA_DRUG_SHORTAGES_WATCHLIST
-2026-06-30,anti-infective injectable proxy,infectious disease,injectable,watchlist,sterile injectable shortage sensitivity proxy,0.90,FDA Drug Shortages public watchlist proxy; replace with downloaded FDA shortage dataset when available,FDA_DRUG_SHORTAGES_WATCHLIST

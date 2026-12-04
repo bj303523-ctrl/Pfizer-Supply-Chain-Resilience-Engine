@@ -1,4 +1,0 @@
-date,region,channel,dependency_share,service_level_sensitivity,demand_variability
-2026-07-08,United States,hospital systems,0.55,0.95,0.7
-2026-07-08,Global,wholesaler distribution,0.35,0.8,0.6
-2026-07-08,Global,government and tender supply,0.1,0.9,0.75
