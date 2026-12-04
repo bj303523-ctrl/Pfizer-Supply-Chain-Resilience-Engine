@@ -1,0 +1,27 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Temporary files
+tmp/
+*.log
+.DS_Store
+
+# Local databases and generated caches
+data/cache/
+*.sqlite
+*.db
+
+# Generated output (review selected files before committing)
+# Do not ignore data/out/ wholesale if publishing dashboard assets
