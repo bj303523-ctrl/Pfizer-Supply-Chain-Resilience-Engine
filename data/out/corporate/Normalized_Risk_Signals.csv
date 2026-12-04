@@ -1,0 +1,73 @@
+Date,Region,Category,Metric,Value,Risk Level,Source,Entity
+2026-07-01,United States,macroeconomic,consumer_price_index,313.2,medium,FRED_MOCK,consumer_price_index
+2026-07-01,United States,macroeconomic,pharma_preparation_ppi,258.4,medium,FRED_MOCK,pharma_preparation_ppi
+2026-07-01,United States,macroeconomic,interest_rate,5.25,high,FRED_MOCK,interest_rate
+2026-07-01,United States,macroeconomic,labor_cost_index,164.7,medium,FRED_MOCK,labor_cost_index
+2026-07-08,United States,logistics,port_activity_index,112.0,critical,IMF_PORTWATCH_MOCK,New York/New Jersey (United States)
+2026-07-08,United States,logistics,port_activity_index,85.0,high,IMF_PORTWATCH_MOCK,Charleston (United States)
+2026-07-08,Netherlands,logistics,port_activity_index,172.0,critical,IMF_PORTWATCH_MOCK,Rotterdam (Netherlands)
+2026-07-08,Singapore,logistics,port_activity_index,244.0,critical,IMF_PORTWATCH_MOCK,Singapore (Singapore)
+2026-07-08,United States,logistics,inbound_supply_flow,5030.0,critical,IMF_PORTWATCH_MOCK,New York/New Jersey (United States)
+2026-07-08,United States,logistics,inbound_supply_flow,3540.0,high,IMF_PORTWATCH_MOCK,Charleston (United States)
+2026-07-08,Netherlands,logistics,inbound_supply_flow,9210.0,critical,IMF_PORTWATCH_MOCK,Rotterdam (Netherlands)
+2026-07-08,Singapore,logistics,inbound_supply_flow,11980.0,critical,IMF_PORTWATCH_MOCK,Singapore (Singapore)
+2026-07-08,United States,logistics,outbound_supply_flow,3590.0,high,IMF_PORTWATCH_MOCK,New York/New Jersey (United States)
+2026-07-08,United States,logistics,outbound_supply_flow,2915.0,high,IMF_PORTWATCH_MOCK,Charleston (United States)
+2026-07-08,Netherlands,logistics,outbound_supply_flow,8200.0,critical,IMF_PORTWATCH_MOCK,Rotterdam (Netherlands)
+2026-07-08,Singapore,logistics,outbound_supply_flow,10980.0,critical,IMF_PORTWATCH_MOCK,Singapore (Singapore)
+2026-07-08,United States,logistics,container_dependency_index,2082.0,high,IMF_PORTWATCH_MOCK,New York/New Jersey (United States)
+2026-07-08,United States,logistics,container_dependency_index,1638.0,medium,IMF_PORTWATCH_MOCK,Charleston (United States)
+2026-07-08,Netherlands,logistics,container_dependency_index,4011.0,critical,IMF_PORTWATCH_MOCK,Rotterdam (Netherlands)
+2026-07-08,Singapore,logistics,container_dependency_index,5064.0,critical,IMF_PORTWATCH_MOCK,Singapore (Singapore)
+2026-07-08,United States,logistics,energy_route_dependency_index,315.0,low,IMF_PORTWATCH_MOCK,New York/New Jersey (United States)
+2026-07-08,United States,logistics,energy_route_dependency_index,178.0,low,IMF_PORTWATCH_MOCK,Charleston (United States)
+2026-07-08,Netherlands,logistics,energy_route_dependency_index,1192.0,high,IMF_PORTWATCH_MOCK,Rotterdam (Netherlands)
+2026-07-08,Singapore,logistics,energy_route_dependency_index,1658.0,critical,IMF_PORTWATCH_MOCK,Singapore (Singapore)
+2026-07-08,US East Coast,geopolitical,conflict_event_intensity,5.0,medium,ACLED_MOCK,United States
+2026-07-08,Western Europe,geopolitical,conflict_event_intensity,2.0,low,ACLED_MOCK,Belgium
+2026-07-08,Southeast Asia,geopolitical,conflict_event_intensity,1.0,low,ACLED_MOCK,Singapore
+2026-07-08,Middle East,geopolitical,conflict_event_intensity,18.0,critical,ACLED_MOCK,Middle East Route Proxy
+2026-07-08,Global,market_financial,pfizer_equity,27.1,low,EODHD_MOCK,pfizer_equity
+2026-07-08,Global,market_financial,crude_oil,82.4,medium,EODHD_MOCK,crude_oil
+2026-07-08,Global,market_financial,natural_gas,3.1,low,EODHD_MOCK,natural_gas
+2026-07-08,Global,financial_statement,revenue,63600000000.0,low,SEC_COMPANYFACTS_MOCK,Pfizer Inc.
+2026-07-08,Global,financial_statement,cost_of_revenue,20400000000.0,medium,SEC_COMPANYFACTS_MOCK,Pfizer Inc.
+2026-07-08,Global,financial_statement,gross_profit,43200000000.0,low,SEC_COMPANYFACTS_MOCK,Pfizer Inc.
+2026-07-08,Global,financial_statement,inventory,9800000000.0,medium,SEC_COMPANYFACTS_MOCK,Pfizer Inc.
+2026-07-08,United States,product_regulatory,medical_necessity,4.0,critical,FDA_ORANGE_BOOK_PROXY,sterile injectable anti-infective proxy
+2026-07-08,United States,product_regulatory,medical_necessity,4.0,critical,FDA_ORANGE_BOOK_PROXY,sterile injectable oncology proxy
+2026-07-08,United States,product_regulatory,medical_necessity,3.0,high,FDA_ORANGE_BOOK_PROXY,sterile injectable analgesic proxy
+2026-07-08,United States,product_regulatory,medical_necessity,2.0,medium,FDA_ORANGE_BOOK_PROXY,sterile injectable electrolyte proxy
+2026-06-30,United States,drug_shortage,shortage_watchlist_pressure,0.9,high,FDA_DRUG_SHORTAGES_WATCHLIST,sterile water injection
+2026-06-30,United States,drug_shortage,shortage_watchlist_pressure,0.96,critical,FDA_DRUG_SHORTAGES_WATCHLIST,epinephrine injection
+2026-06-30,United States,drug_shortage,shortage_watchlist_pressure,0.96,critical,FDA_DRUG_SHORTAGES_WATCHLIST,norepinephrine injection
+2026-06-30,United States,drug_shortage,shortage_watchlist_pressure,0.94,high,FDA_DRUG_SHORTAGES_WATCHLIST,oncology injectable proxy
+2026-06-30,United States,drug_shortage,shortage_watchlist_pressure,0.9,high,FDA_DRUG_SHORTAGES_WATCHLIST,anti-infective injectable proxy
+2026-07-08,US Midwest,network_site,site_criticality,0.9,high,PFIZER_PUBLIC_PROXY,"Kalamazoo, MI"
+2026-07-08,US East Coast,network_site,site_criticality,0.95,critical,PFIZER_PUBLIC_PROXY,"Rocky Mount, NC"
+2026-07-08,US Midwest,network_site,site_criticality,0.85,high,PFIZER_PUBLIC_PROXY,"McPherson, KS"
+2026-07-08,Western Europe,network_site,site_criticality,0.8,medium,PFIZER_PUBLIC_PROXY,"Puurs, Belgium"
+2026-07-08,Southeast Asia,network_site,site_criticality,0.7,medium,PFIZER_PUBLIC_PROXY,Singapore
+2026-07-08,US Midwest,supplier_dependency,weighted_lead_time_variance,5.6,high,SYNTHETIC_SUPPLIER_MAP,"Kalamazoo, MI primary"
+2026-07-08,US Midwest,supplier_dependency,weighted_lead_time_variance,1.5,low,SYNTHETIC_SUPPLIER_MAP,"Kalamazoo, MI secondary"
+2026-07-08,US East Coast,supplier_dependency,weighted_lead_time_variance,5.6,high,SYNTHETIC_SUPPLIER_MAP,"Rocky Mount, NC primary"
+2026-07-08,US East Coast,supplier_dependency,weighted_lead_time_variance,1.5,low,SYNTHETIC_SUPPLIER_MAP,"Rocky Mount, NC secondary"
+2026-07-08,US Midwest,supplier_dependency,weighted_lead_time_variance,5.6,high,SYNTHETIC_SUPPLIER_MAP,"McPherson, KS primary"
+2026-07-08,US Midwest,supplier_dependency,weighted_lead_time_variance,1.5,low,SYNTHETIC_SUPPLIER_MAP,"McPherson, KS secondary"
+2026-07-08,Western Europe,supplier_dependency,weighted_lead_time_variance,5.6,high,SYNTHETIC_SUPPLIER_MAP,"Puurs, Belgium primary"
+2026-07-08,Western Europe,supplier_dependency,weighted_lead_time_variance,1.5,low,SYNTHETIC_SUPPLIER_MAP,"Puurs, Belgium secondary"
+2026-07-08,Southeast Asia,supplier_dependency,weighted_lead_time_variance,5.6,high,SYNTHETIC_SUPPLIER_MAP,Singapore primary
+2026-07-08,Southeast Asia,supplier_dependency,weighted_lead_time_variance,1.5,low,SYNTHETIC_SUPPLIER_MAP,Singapore secondary
+2026-07-08,US Midwest,route_exposure,route_criticality,0.78,high,PFIZER_ROUTE_PROXY,"Kalamazoo, MI via New York/New Jersey"
+2026-07-08,US East Coast,route_exposure,route_criticality,0.86,high,PFIZER_ROUTE_PROXY,"Rocky Mount, NC via Charleston"
+2026-07-08,US Midwest,route_exposure,route_criticality,0.72,medium,PFIZER_ROUTE_PROXY,"McPherson, KS via Houston"
+2026-07-08,Western Europe,route_exposure,route_criticality,0.82,high,PFIZER_ROUTE_PROXY,"Puurs, Belgium via Rotterdam"
+2026-07-08,Southeast Asia,route_exposure,route_criticality,0.88,high,PFIZER_ROUTE_PROXY,Singapore via Singapore
+2026-07-08,United States,demand_criticality,product_shortage_pressure,0.871,high,PUBLIC_DEMAND_PROXY,sterile anti-infectives
+2026-07-08,United States,demand_criticality,product_shortage_pressure,0.891,high,PUBLIC_DEMAND_PROXY,sterile oncology
+2026-07-08,United States,demand_criticality,product_shortage_pressure,0.6679999999999999,medium,PUBLIC_DEMAND_PROXY,sterile analgesics
+2026-07-08,Western Europe,demand_criticality,product_shortage_pressure,0.784,medium,PUBLIC_DEMAND_PROXY,sterile vaccines and biologics
+2026-07-08,Southeast Asia,demand_criticality,product_shortage_pressure,0.6549999999999999,medium,PUBLIC_DEMAND_PROXY,sterile regional supply
+2026-07-08,United States,distribution_channel,channel_service_pressure,0.36574999999999996,high,PFIZER_CHANNEL_PROXY,hospital systems
+2026-07-08,Global,distribution_channel,channel_service_pressure,0.16799999999999998,low,PFIZER_CHANNEL_PROXY,wholesaler distribution
+2026-07-08,Global,distribution_channel,channel_service_pressure,0.0675,low,PFIZER_CHANNEL_PROXY,government and tender supply

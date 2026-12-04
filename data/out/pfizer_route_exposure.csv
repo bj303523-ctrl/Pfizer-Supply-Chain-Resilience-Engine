@@ -1,0 +1,6 @@
+date,site_id,site,region,product_family,primary_port,route_region,route_criticality
+2026-07-08,PFE-KAL,"Kalamazoo, MI",US Midwest,sterile anti-infectives,New York/New Jersey,United States,0.78
+2026-07-08,PFE-ROM,"Rocky Mount, NC",US East Coast,sterile oncology,Charleston,United States,0.86
+2026-07-08,PFE-MCP,"McPherson, KS",US Midwest,sterile analgesics,Houston,United States,0.72
+2026-07-08,PFE-PUU,"Puurs, Belgium",Western Europe,sterile vaccines and biologics,Rotterdam,Netherlands,0.82
+2026-07-08,PFE-SGP,Singapore,Southeast Asia,sterile regional supply,Singapore,Singapore,0.88

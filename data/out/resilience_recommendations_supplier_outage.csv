@@ -1,0 +1,10 @@
+region,weighted_risk,average_risk,signal_count,cost_pressure_score,continuity_risk_score,resilience_score,recommended_action
+United States,13.4,2.608695652173913,23,49.14,67.17,0.0,Activate dual-source plan and raise safety stock for critical injectables
+US East Coast,5.1,3.142857142857143,7,49.14,79.69,5.5,Activate dual-source plan and raise safety stock for critical injectables
+Singapore,5.0,4.0,5,49.14,100.0,0.0,Activate dual-source plan and raise safety stock for critical injectables
+Netherlands,4.75,3.8,5,49.14,95.0,0.0,Activate dual-source plan and raise safety stock for critical injectables
+US Midwest,3.9000000000000004,3.0,6,49.14,75.0,14.55,Activate dual-source plan and raise safety stock for critical injectables
+Southeast Asia,2.65,2.4,5,49.14,60.23,30.4,Increase inventory buffer and qualify alternate logistics route
+Western Europe,2.65,2.4,5,49.14,60.23,30.4,Increase inventory buffer and qualify alternate logistics route
+Global,2.0,1.6666666666666667,6,49.14,35.0,50.05,Monitor weekly and prepare contingency playbook
+Middle East,0.8,4.0,1,49.14,20.0,65.8,Monitor weekly and prepare contingency playbook

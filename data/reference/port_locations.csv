@@ -1,0 +1,6 @@
+port_name,country,latitude,longitude,source_note
+New York/New Jersey,United States,40.6681,-74.0451,Public coordinate proxy for Port of New York and New Jersey
+Charleston,United States,32.7812,-79.9311,Public coordinate proxy for Port of Charleston
+Houston,United States,29.7604,-95.3698,Public coordinate proxy for Port Houston
+Rotterdam,Netherlands,51.9434,4.1410,Public coordinate proxy for Port of Rotterdam
+Singapore,Singapore,1.2644,103.8200,Public coordinate proxy for Port of Singapore

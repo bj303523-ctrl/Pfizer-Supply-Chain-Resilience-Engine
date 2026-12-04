@@ -1,0 +1,6 @@
+site_id,site,site_type,city,country,latitude,longitude,source_note
+PFE-KAL,"Kalamazoo, MI",manufacturing_site,Kalamazoo,United States,42.2917,-85.5872,Public city-level coordinate proxy for Pfizer Kalamazoo site
+PFE-ROM,"Rocky Mount, NC",manufacturing_site,Rocky Mount,United States,35.9382,-77.7905,Public city-level coordinate proxy for Pfizer Rocky Mount site
+PFE-MCP,"McPherson, KS",manufacturing_site,McPherson,United States,38.3708,-97.6642,Public city-level coordinate proxy for Pfizer McPherson site
+PFE-PUU,"Puurs, Belgium",manufacturing_site,Puurs,Belgium,51.0748,4.2887,Public city-level coordinate proxy for Pfizer Puurs site
+PFE-SGP,Singapore,manufacturing_site,Singapore,Singapore,1.3521,103.8198,Public city-level coordinate proxy for Pfizer Singapore site
